@@ -32,13 +32,13 @@ All labs are organized into separate folders to maintain a structured and easily
 
 | Lab | Description |
 |---|---|
-| Lab 01 | Python and Selenium Basics |
-| Lab 02 | Selenium WebDriver Basics |
-| Lab 03 | Website Navigation |
-| Lab 04 | Handling Alerts and Pop-ups |
-| Lab 05 | Waiting Mechanisms |
+| Lab 01 | Launch Browser & Navigate URLs |
+| Lab 02 | Locating Web Elements |
+| Lab 03 | Interacting with Form Elements |
+| Lab 04 | Handling Alerts & Pop-ups |
+| Lab 05 | Waiting Mechanisms (Basic) |
 | Lab 06 | Taking Screenshots |
-| Lab 07 | Form Validation Using Selenium |
+| Lab 07 | Form Validation using Selenium |
 
 *Lab descriptions should be updated according to the official lab manuals.*
 
