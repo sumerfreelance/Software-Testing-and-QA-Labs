@@ -40,15 +40,12 @@ All labs are organized into separate folders to maintain a structured and easily
 | Lab 06 | Taking Screenshots |
 | Lab 07 | Form Validation using Selenium |
 
-*Lab descriptions should be updated according to the official lab manuals.*
-
 ## Repository Structure
 
 Each lab contains the following folders:
 
 - **Tasks:** Python source code, scripts, and related files.
-- **Output/screenshots:** Screenshots of code execution and browser results.
-- **Output/results:** Execution outputs, reports, and test results.
+- **Output:** Screenshots of code execution.
 
 ## Submission Information
 
